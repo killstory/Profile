@@ -77,7 +77,7 @@ const experienceDetails: Record<string, {
       "Committed to driving innovation, transparency, and institutional standards within the evolving global DeFi and digital asset ecosystem."
     ],
     links: [
-      { label: "PAMS Fund Deck", url: "https://canva.link/amsfund" }
+      { label: "pamsfund.com", url: "https://pamsfund.com" }
     ]
   },
   "spectre-labs": {
