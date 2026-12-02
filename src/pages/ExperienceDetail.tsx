@@ -27,7 +27,6 @@ import tecCover from "@/assets/tec-cover.jpg";
 import srichandCover from "@/assets/srichand-cover.jpg";
 import forruCover from "@/assets/forru-cover.jpg";
 import mahidolCover from "@/assets/mahidol-cover.jpg";
-import gulfLabsCover from "@/assets/gulf-labs-cover.png";
 
 const experienceDetails: Record<string, {
   title: string;
@@ -40,29 +39,6 @@ const experienceDetails: Record<string, {
   links?: { label: string; url: string }[];
   gallery?: { image: string; caption: string; url?: string }[];
 }> = {
-  "gulf-labs": {
-    title: "Gulf Labs",
-    role: "Partnership",
-    period: "February 2026 - Present",
-    location: "Thailand",
-    image: gulfLabsCover,
-    description: "Invest and Build the Future at the Leading Edge of the Blockchain Space. Focused on Digital Assets, Venture Investment, Blockchain Infrastructure and Strategic Ecosystem growth.",
-    responsibilities: [
-      "Invest and partner or incubate protocols that align with Gulf's ecosystem",
-      {
-        title: "Operate Blockchain Infrastructure",
-        items: [
-          "Enterprise-grade validator operations",
-          "ZK-proof / modular compute infrastructure",
-          "High-performance workloads via Gulf's hyperscale datacenter",
-          "Tokenization infrastructure"
-        ]
-      }
-    ],
-    links: [
-      { label: "Gulf Labs Deck", url: "https://docs.google.com/presentation/d/1BOfXWO_Z3j8CUY79QUJHu5VdvtDZnsSsG_DC_GxOZ3U/edit?usp=sharing" }
-    ]
-  },
   "ams-fund": {
     title: "PAMS FUND",
     role: "Co-Founder & Chief Investment Officer",

@@ -1,17 +1,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, Briefcase, FlaskConical, BarChart3, Brain, Building2, Landmark } from 'lucide-react';
+import { ArrowUpRight, Briefcase, FlaskConical, BarChart3, Brain, Building2 } from 'lucide-react';
 
 // All current roles (Present) matching experiences
 const currentRoles = [
-  {
-    name: 'Gulf Labs',
-    role: 'Partnership',
-    period: 'February 2026 - Present',
-    slug: 'gulf-labs',
-    icon: Landmark
-  },
   {
     name: 'PAMS Fund',
     role: 'Co-Founder & Chief Investment Officer',
