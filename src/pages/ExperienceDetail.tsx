@@ -65,7 +65,7 @@ const experienceDetails: Record<string, {
   },
   "ams-fund": {
     title: "PAMS FUND",
-    role: "Chief Investment Officer",
+    role: "Co-Founder & Chief Investment Officer",
     period: "August 2025 - Present",
     location: "Thailand",
     image: amsFundCover,

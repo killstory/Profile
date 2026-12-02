@@ -35,7 +35,7 @@ const experiences: Experience[] = [{
   isPresent: true
 }, {
   title: "PAMS Fund",
-  category: "Chief Investment Officer",
+  category: "Co-Founder & Chief Investment Officer",
   year: "Aug 2025 - Present",
   slug: "ams-fund",
   image: amsFundCover,

@@ -14,7 +14,7 @@ const currentRoles = [
   },
   {
     name: 'PAMS Fund',
-    role: 'Chief Investment Officer',
+    role: 'Co-Founder & Chief Investment Officer',
     period: 'Aug 2025 - Present',
     slug: 'ams-fund',
     icon: BarChart3
@@ -141,7 +141,7 @@ export const IntroSection = () => {
                       </h3>
                       <ArrowUpRight className="w-3.5 h-3.5 text-muted-foreground opacity-0 group-hover:opacity-100 group-hover:text-primary transition-all shrink-0" />
                     </div>
-                    <p className="text-sm text-muted-foreground truncate">{role.role}</p>
+                    <p className="text-sm text-muted-foreground">{role.role}</p>
                   </div>
 
                   {/* Status Badge */}
