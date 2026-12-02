@@ -64,12 +64,12 @@ const experienceDetails: Record<string, {
     ]
   },
   "ams-fund": {
-    title: "AMS FUND",
+    title: "PAMS FUND",
     role: "Chief Investment Officer",
     period: "August 2025 - Present",
     location: "Thailand",
     image: amsFundCover,
-    description: "AMS Fund is a private investment fund operated by our family office.",
+    description: "PAMS Fund is a private investment fund operated by our family office.",
     responsibilities: [
       "Manage strategic fund operations totaling over $10M, delivering consistent and risk adjusted performance in decentralized finance markets.",
       "Lead capital allocation across yield stablecoin farming, liquidity provisioning, and protocol revenue share models to maximize capital efficiency.",
@@ -77,7 +77,7 @@ const experienceDetails: Record<string, {
       "Committed to driving innovation, transparency, and institutional standards within the evolving global DeFi and digital asset ecosystem."
     ],
     links: [
-      { label: "AMS Fund Deck", url: "https://canva.link/amsfund" }
+      { label: "PAMS Fund Deck", url: "https://canva.link/amsfund" }
     ]
   },
   "spectre-labs": {

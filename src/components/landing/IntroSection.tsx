@@ -13,7 +13,7 @@ const currentRoles = [
     icon: Landmark
   },
   {
-    name: 'AMS Fund',
+    name: 'PAMS Fund',
     role: 'Chief Investment Officer',
     period: 'Aug 2025 - Present',
     slug: 'ams-fund',

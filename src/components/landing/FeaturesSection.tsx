@@ -34,7 +34,7 @@ const experiences: Experience[] = [{
   logoStyle: 'gulf',
   isPresent: true
 }, {
-  title: "AMS Fund",
+  title: "PAMS Fund",
   category: "Chief Investment Officer",
   year: "Aug 2025 - Present",
   slug: "ams-fund",
